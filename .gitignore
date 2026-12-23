@@ -1,0 +1,21 @@
+# Generated logs
+*.log
+
+#Generated password files
+passwords.txt
+
+# Genetared reports
+network_*.txt
+health-*.txt
+
+#Vim tempoary files
+*.smp
+*.swo
+*.swm
+*.swn
+*.swx
+
+# Python cache
+__pycache__/
+*.pyc
+
